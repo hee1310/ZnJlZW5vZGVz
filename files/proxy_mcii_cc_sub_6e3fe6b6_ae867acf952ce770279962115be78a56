@@ -1,0 +1,13 @@
+proxies:
+    - name: 订阅已到期 · 请到平台签到激活
+      port: 9
+      server: 127.0.0.1
+      type: socks5
+      udp: false
+proxy-groups:
+    - name: 请到平台签到激活
+      proxies:
+        - 订阅已到期 · 请到平台签到激活
+      type: select
+rules:
+    - MATCH,REJECT
