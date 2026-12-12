@@ -1,0 +1,246 @@
+# Generated configs for clash-meta with Cloudflare MASQUE & WireGuard proxies that have amnezia v2 parameters.
+# Time is: 2026-12-11T21:48:03.793471
+
+mixed-port: 7890
+ipv6: true
+allow-lan: true
+mode: rule
+log-level: error
+find-process-mode: strict
+global-client-fingerprint: chrome
+keep-alive-idle: 10
+keep-alive-interval: 15
+unified-delay: true
+disable-keep-alive: false
+external-ui: ui
+external-controller: 127.0.0.1:9090
+external-ui-url: "https://github.com/MetaCubeX/metacubexd/archive/refs/heads/gh-pages.zip"
+external-controller-cors:
+  allow-origins:
+    - "*"
+  allow-private-network: true
+profile:
+  store-selected: true
+  store-fake-ip: true
+
+dns:
+  enable: true
+  ipv6: false
+  respect-rules: false
+  use-system-hosts: false
+  listen: 127.0.0.1:1053
+  nameserver:
+    - "1.1.1.1#🇮🇷AUTO-IR-DIALER"
+  proxy-server-nameserver:
+    - 8.8.8.8#DIRECT
+  direct-nameserver:
+    - 8.8.8.8#DIRECT
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter-mode: blacklist
+  fake-ip-filter:
+    - "+.lan"
+    - "+.local"
+
+tun:
+  enable: true
+  mtu: 8880
+  stack: mixed
+  auto-route: true
+  auto-redirect: true
+  auto-detect-interface: true
+  endpoint-independent-nat: false
+  dns-hijack:
+    - "any:53"
+    - "tcp://any:53"
+
+warp-dialer-common: &warp-dialer-common
+  type: wireguard
+  ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8cd9:50bb:ef2c:c3cd:a344/128
+  ip-version: ipv4
+  private-key: MLhUEStOGfaYuk8D/6wlNdEGZO+KgSDqbpAGp5evG2E=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  allowed-ips:
+    - 0.0.0.0/0
+    - ::/0
+  reserved: sUpX
+  udp: true
+  mtu: 1280
+  amnezia-wg-option:
+    jc: 3
+    jmin: 10
+    jmax: 50
+
+warp-entry-common: &warp-entry-common
+  type: wireguard
+  ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8435:867b:db54:1854:452b/128
+  ip-version: ipv4
+  private-key: iKxJXzVUG3LFOPN59NMecgCxqflg004XJskW8g8zNng=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  allowed-ips:
+    - 0.0.0.0/0
+    - ::/0
+  reserved: +QWF
+  udp: true
+  mtu: 1280
+
+masque-common: &masque-common
+  type: masque
+  public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+  uri: https://cloudflareaccess.com
+  mtu: 1280
+  udp: true
+  remote-dns-resolve: true
+  congestion-controller: bbr
+  network: h2
+  dns:
+    - 1.1.1.1
+    - 8.8.8.8
+
+proxies:
+  - name: IR-DIALER-01
+    <<: *warp-dialer-common
+    server: 188.114.97.134
+    port: 890
+
+  - name: EU-ENTRY-01
+    <<: *warp-entry-common
+    server: 162.159.192.1
+    port: 2408
+    dialer-proxy: IR-DIALER-01
+
+  - name: IR-DIALER-02
+    <<: *warp-dialer-common
+    server: 188.114.96.155
+    port: 890
+
+  - name: EU-ENTRY-02
+    <<: *warp-entry-common
+    server: 162.159.192.1
+    port: 2408
+    dialer-proxy: IR-DIALER-02
+
+  - name: IR-DIALER-03
+    <<: *warp-dialer-common
+    server: 8.6.112.184
+    port: 890
+
+  - name: EU-ENTRY-03
+    <<: *warp-entry-common
+    server: 162.159.192.1
+    port: 2408
+    dialer-proxy: IR-DIALER-03
+
+  - name: IR-DIALER-04
+    <<: *warp-dialer-common
+    server: 188.114.97.57
+    port: 1070
+
+  - name: EU-ENTRY-04
+    <<: *warp-entry-common
+    server: 162.159.192.1
+    port: 2408
+    dialer-proxy: IR-DIALER-04
+
+  - name: IR-DIALER-05
+    <<: *warp-dialer-common
+    server: 8.6.112.84
+    port: 968
+
+  - name: EU-ENTRY-05
+    <<: *warp-entry-common
+    server: 162.159.192.1
+    port: 2408
+    dialer-proxy: IR-DIALER-05
+
+  - name: MASQUE-01
+    <<: *masque-common
+    private-key: MHcCAQEEIGIgeJ3rE3JGkLoo2tY966tM3hCp7hXIDKCZ1XKf7/YWoAoGCCqGSM49AwEHoUQDQgAEKPn42335XBW3DUllpNUlbKmLATX35P8n+iT8/F24xJCw7re4mERVmy2csaq40ObWovM3npIYkGehfZs3+6ylCw==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8863:1117:7928:cb40:bf63
+    server: 162.159.198.26
+    port: 8095
+    sni: www.bing.com
+
+  - name: MASQUE-02
+    <<: *masque-common
+    private-key: MHcCAQEEIGIgeJ3rE3JGkLoo2tY966tM3hCp7hXIDKCZ1XKf7/YWoAoGCCqGSM49AwEHoUQDQgAEKPn42335XBW3DUllpNUlbKmLATX35P8n+iT8/F24xJCw7re4mERVmy2csaq40ObWovM3npIYkGehfZs3+6ylCw==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8863:1117:7928:cb40:bf63
+    server: 162.159.198.43
+    port: 1701
+    sni: speed.cloudflare.com
+
+  - name: MASQUE-03
+    <<: *masque-common
+    private-key: MHcCAQEEIHcVqEeI53kjMpCLK7DiHS+ZE8BghR1DThWH7cSn2hnBoAoGCCqGSM49AwEHoUQDQgAEjBWp0xSaZUJ/aE96fG3PuuvmDecH3jVOfF+wPmdy7l2EeB9sa44f/IwYpuWFwSCi7RQhOPabbOZZ4Gk13qrHnA==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:81c0:aef8:413e:b4f9:315e
+    server: 162.159.198.169
+    port: 4443
+    sni: www.microsoft.com
+
+  - name: MASQUE-04
+    <<: *masque-common
+    private-key: MHcCAQEEIHcVqEeI53kjMpCLK7DiHS+ZE8BghR1DThWH7cSn2hnBoAoGCCqGSM49AwEHoUQDQgAEjBWp0xSaZUJ/aE96fG3PuuvmDecH3jVOfF+wPmdy7l2EeB9sa44f/IwYpuWFwSCi7RQhOPabbOZZ4Gk13qrHnA==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:81c0:aef8:413e:b4f9:315e
+    server: 162.159.198.232
+    port: 443
+    sni: www.ntu.edu.sg
+
+proxy-groups:
+  - name: ⚪PROXIES
+    type: select
+    include-all: true
+    exclude-filter: DIALER
+    proxies:
+      - 🎭AUTO-MASQUE
+      - 🇪🇺AUTO-EU-ENTRY
+      - DIRECT
+
+  - name: 🇮🇷AUTO-IR-DIALER
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 180
+    tolerance: 50
+    proxies:
+      - IR-DIALER-01
+      - IR-DIALER-02
+      - IR-DIALER-03
+      - IR-DIALER-04
+      - IR-DIALER-05
+
+  - name: 🇪🇺AUTO-EU-ENTRY
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 180
+    tolerance: 50
+    proxies:
+      - EU-ENTRY-01
+      - EU-ENTRY-02
+      - EU-ENTRY-03
+      - EU-ENTRY-04
+      - EU-ENTRY-05
+
+  - name: 🎭AUTO-MASQUE
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 180
+    tolerance: 50
+    proxies:
+      - MASQUE-01
+      - MASQUE-02
+      - MASQUE-03
+      - MASQUE-04
+
+rules:
+  - MATCH,⚪PROXIES
+
+ntp:
+  enable: true
+  server: time.cloudflare.com
+  port: 123
+  interval: 30

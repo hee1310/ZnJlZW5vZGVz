@@ -1,0 +1,150 @@
+proxies:
+- cipher: aes-256-cfb
+  country: 🏁 ZZ
+  name: 🇻🇳VN²_1|0.9MB/s|GPT⁺|YT|X|History|[原生|机房]
+  password: "Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV"
+  port: 38388
+  server: 103.186.155.79
+  type: ss
+- cipher: chacha20-ietf
+  name: 🇭🇰HK²_1|0.6MB/s|X|History
+  password: asd123456
+  port: 8388
+  server: 103.149.183.80
+  type: ss
+- cipher: aes-256-cfb
+  country: 🇨🇳 CN
+  name: 🇻🇳VN²_2|1.8MB/s|X|History
+  password: "Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV"
+  port: 38388
+  server: 103.186.155.112
+  type: ss
+- cipher: aes-256-cfb
+  country: 🏁ZZ
+  name: 🇻🇳VN²_3|0.9MB/s|GPT⁺|YT-US|X|History
+  password: "Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV"
+  port: 38388
+  server: 103.186.154.70
+  type: ss
+- cipher: aes-256-cfb
+  country: 🏁ZZ
+  name: 🇻🇳VN²_4|1.3MB/s|GPT|GM|YT|X|[原生|机房]
+  password: "Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV"
+  port: 38388
+  server: 103.186.155.26
+  type: ss
+- cipher: aes-256-cfb
+  country: 🏁ZZ
+  name: 🇻🇳VN²_5|2.3MB/s|GPT|YT-US|X|History|[原生|机房]
+  password: "Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV"
+  port: 38388
+  server: 103.186.155.33
+  type: ss
+- cipher: aes-256-cfb
+  country: 🏁ZZ
+  name: 🇻🇳VN²_6|0.6MB/s|GPT|X|History
+  password: "Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV"
+  port: 38388
+  server: 103.186.155.128
+  type: ss
+- alpn:
+  - http/1.1
+  client-fingerprint: random
+  name: 🇰🇷KR¹-SG⁰_1|3.5MB/s|X
+  network: ws
+  port: 32920
+  server: 203.170.125.48
+  servername: snippet.gfw.nn.kg
+  tls: true
+  type: vless
+  udp: true
+  uuid: 948fac3c-42bf-41a6-a5f9-704d36ff0d8d
+  ws-opts:
+    headers:
+      Host: snippet.gfw.nn.kg
+    path: /danfeng
+- name: 🏴‍☠_1🇮🇩ID²_1|0.6MB/s|1.2MB/s|X|History
+  password: ""
+  port: 8199
+  server: 223.25.110.37
+  skip-cert-verify: true
+  type: socks5
+  username: ""
+- cipher: aes-256-cfb
+  country: 🏁 ZZ
+  name: 🇻🇳VN²_7|0.8MB/s|GPT|X|History
+  password: "Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV"
+  port: 38388
+  server: 103.186.155.222
+  type: ss
+- cipher: aes-256-cfb
+  country: 🏁 ZZ
+  name: 🇻🇳VN²_8|1.7MB/s|GPT⁺|X|[原生|机房]
+  password: "Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV"
+  port: 38388
+  server: 103.186.154.21
+  type: ss
+- cipher: aes-256-cfb
+  country: 🏁 ZZ
+  name: 🇻🇳VN²_9|1.1MB/s|GPT|X|History|[原生|机房]
+  password: "Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV"
+  port: 38388
+  server: 103.186.154.220
+  type: ss
+- alpn:
+  - ""
+  alterId: "0"
+  cipher: auto
+  name: 🇺🇸US²_1|4.6MB/s|X|History|[广播|机房]
+  network: ws
+  port: 2086
+  server: hb.seacloudmachinery.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: rootface💀
+  ws-opts:
+    headers: {}
+    path: /telegram id @rootface
+  xudp: true
+- name: 🇭🇰HK²_2|3.8MB/s|YT-CN|X|History
+  password: <password>
+  port: 8443
+  server: 9e8b2077-t9zts0-tdq4vj-1l0qa.hkt.cdnhuawei.com
+  tls: true
+  type: http
+  udp: true
+  username: 0720c874-35e8-11ef-aa88-f23c913c8d2b
+- name: 🇰🇷KR²_1|0.9MB/s|YT|X|History
+  password: test.+
+  port: 30446
+  server: testkr3.ssv.vc
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: test
+- alpn:
+  - http/1.1
+  client-fingerprint: random
+  name: 🇰🇷KR¹-SG⁰_2|2.0MB/s|5%|D+|X|[广播|机房]
+  network: ws
+  port: 17988
+  server: 125.137.81.171
+  servername: snippet.fgfw.ndjp.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 948fac3c-42bf-41a6-a5f9-704d36ff0d8d
+  ws-opts:
+    headers:
+      Host: snippet.fgfw.ndjp.net
+    path: /danfeng
+- cipher: aes-256-cfb
+  country: 🏁 ZZ
+  name: 🇻🇳VN²_10|1.1MB/s|GPT|GM|X|History
+  password: "Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV"
+  port: 38388
+  server: 103.186.155.109
+  type: ss

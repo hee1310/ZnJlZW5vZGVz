@@ -1,0 +1,2871 @@
+proxies:
+- name: 🇭🇰HK²_1|0.9MB/s|1%|YT|NF|D+|X|[原生|住宅]
+  password: 0fcf5a7a-e1b7-11ec-a352-f23c91cfbbc9
+  port: 5228
+  server: e194379d-t9zts0-tq9o8d-1d3bw.cm4.oshuawei.com
+  sni: e194379d-t9zts0-tq9o8d-1d3bw.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 0fcf5a7a-e1b7-11ec-a352-f23c91cfbbc9
+- down: 2000
+  name: 🇭🇰HK²_2|5.2MB/s|3%|GPT⁺|GM|YT|NF|D+|X|History|[广播|机房]
+  password: 9e0f72bb-7ad6-4383-994a-497569a94d74
+  port: 88
+  server: jpaws.ccwink.photos
+  skip-cert-verify: true
+  sni: hkak.ccwink.cc
+  type: hysteria2
+  up: 2000
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹⁺_1|0.6MB/s|TK|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 82.117.245.170
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- name: 🇺🇸US²_1|0.8MB/s|0%|GPT⁺|YT|TK|NF|X|Succeed|[原生|机房]
+  password: 6857f1bc-f27b-11ea-87ad-f23c913c8d2b
+  port: 443
+  server: 8b8d8416-tegxs0-tgzvop-hns7.sj.hyhuawei.com
+  sni: 8b8d8416-tegxs0-tgzvop-hns7.sj.hyhuawei.com
+  tls: true
+  type: http
+  username: 6857f1bc-f27b-11ea-87ad-f23c913c8d2b
+- auth: 9e0f72bb-7ad6-4383-994a-497569a94d74
+  down: 2000
+  name: 🇭🇰HK²_3|2.1MB/s|3%|GPT⁺|GM|YT|D+|X|History|[广播|机房]
+  password: 9e0f72bb-7ad6-4383-994a-497569a94d74
+  port: 88
+  server: hkaws.ccwink.photos
+  skip-cert-verify: true
+  sni: hkak.ccwink.cc
+  type: hysteria2
+  udp: true
+  up: 2000
+- delay: 962
+  name: 🇰🇷KR¹-GB⁰_1|0.6MB/s|10%|GPT|GM|YT|NF|D+|X|[原生|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 22558
+  server: 152.69.229.175
+  skip-cert-verify: true
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: Koma-YT.PAGeS.Dev
+    path: /trTelegram🇨🇳 @WangCai2
+- name: 🇺🇸US²_2|0.5MB/s|0%|GPT⁺|GM|YT|TK|NF|X|[原生|机房]
+  password: 759bf004-6137-11ec-bd7c-f23c913c8d2b
+  port: 443
+  server: 60475039-teisg0-thiwul-1gcq2.sj.hyhuawei.com
+  sni: 60475039-teisg0-thiwul-1gcq2.sj.hyhuawei.com
+  tls: true
+  type: http
+  username: 759bf004-6137-11ec-bd7c-f23c913c8d2b
+- name: 🇭🇰HK²_4|0.7MB/s|1%|YT|NF|D+|X|[原生|住宅]
+  password: de629d50-1711-11ed-bd7c-f23c913c8d2b
+  port: 5228
+  server: c713e5f5-ta1og0-tlpfci-1jdha.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: de629d50-1711-11ed-bd7c-f23c913c8d2b
+- client-fingerprint: chrome
+  name: 🇸🇬SG¹⁺_1|5.0MB/s|X
+  network: ws
+  port: 2096
+  server: 172.64.147.231
+  servername: kalami-eew.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: df862b4c-2150-4b36-81ac-405036cf9ff6
+  ws-opts:
+    headers:
+      Host: kalami-eew.pages.dev
+    path: /
+- name: 🇹🇼TW²_1|1.5MB/s|GPT⁺|GM|YT|NF|D+|X|History|[原生|住宅]
+  password: ""
+  port: 443
+  server: 118.163.99.115
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ""
+- client-fingerprint: chrome
+  name: 🇺🇸US¹-DE⁰_1|0.8MB/s|GM|YT|TK|NF|D+|X|[原生|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 154.17.8.126
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.100 Safari/537.36
+    path: /trTelegram @WangCai2
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹⁺_2|0.7MB/s|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2096
+  server: 104.20.5.134
+  skip-cert-verify: true
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.110 Safari/537.36
+    path: /tr
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹⁺_3|0.8MB/s|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2096
+  server: 167.71.43.254
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.87 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  name: 🇫🇷FR¹-SE⁰_1|0.6MB/s|GPT|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 217.60.63.44
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.100 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- name: 🇭🇰HK²_5|0.6MB/s|YT|NF|D+|X|[原生|住宅]
+  password: 990e8f34-bd4f-11ef-bdb9-f23c91cfbbc9
+  port: 5228
+  server: 07be56a8-ta1og0-tac59v-i8ie.cm4.oshuawei.com
+  sni: 07be56a8-ta1og0-tac59v-i8ie.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 990e8f34-bd4f-11ef-bdb9-f23c91cfbbc9
+- client-fingerprint: random
+  name: 🇸🇬SG¹-US⁰_1|4.5MB/s|GPT⁺|GM|YT|NF|D+|X|History|[广播|机房]
+  network: ws
+  port: 2096
+  server: www.gov.ua
+  servername: c7dabe95.proxy-978.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  ws-opts:
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+    path: /?ed=2560
+- name: 🇺🇸US²_3|1.3MB/s|0%|GPT⁺|GM|TK|NF|X|[原生|机房]
+  password: c1785de0-212f-11ef-92aa-f23c9164ca5d
+  port: 15229
+  server: de49c7c1-tegxs0-tfpsin-1q3dm.cu.oshuawei.com
+  tls: true
+  type: http
+  username: c1785de0-212f-11ef-92aa-f23c9164ca5d
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹-DE⁰_1|0.8MB/s|GPT|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 134.209.202.86
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.110 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- name: 🇫🇷FR²_1|0.8MB/s|GPT⁺|TK|NF|D+|X|History|[原生|机房]
+  password: dongtaiwang.com
+  port: 41784
+  ports: 41283,40022,41000-42000
+  server: 163.172.113.118
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  tfo: false
+  type: hysteria2
+- name: 🇭🇰HK²_6|0.6MB/s|1%|YT|NF|D+|X|Succeed|[原生|住宅]
+  password: 1b9c460e-f026-11ef-b737-f23c91cfbbc9
+  port: 5228
+  server: 8a656c71-tegxs0-tet9be-1s0a7.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 1b9c460e-f026-11ef-b737-f23c91cfbbc9
+- client-fingerprint: random
+  name: 🇸🇬SG¹-US⁰_2|5.7MB/s|GPT⁺|YT|NF|D+|X|[广播|机房]
+  network: ws
+  port: 443
+  server: icook.hk
+  servername: c7dabe95.proxy-978.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  ws-opts:
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+    path: /?ed=2560
+- name: 🇹🇼TW²_2|0.9MB/s|GPT⁺|GM|YT|D+|X|History|[原生|住宅]
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: tw4-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: 🇭🇰HK²_7|2.3MB/s|YT|NF|X|Succeed|[广播|机房]
+  password: ""
+  port: 8080
+  server: 47.243.181.85
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ""
+- alterId: "0"
+  cipher: auto
+  name: 🏴‍☠_1🔴🇯🇵[🎬🤖📺🔍]_github.com/Ruk1ng001_0a2f5e7d|2.5MB/s|X
+  network: tcp
+  port: 60008
+  server: jp0090.lv2.zero1890.com
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 813fbbe3-4679-4a7f-afd3-c2e5319b5e3b
+  xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇰🇷KR²_1|2.7MB/s|2%|GPT⁺|GM|YT|NF|X|Succeed|[广播|商宽]
+  network: tcp
+  port: 9090
+  reality-opts:
+    public-key: ODzKAEHv91mzcUNt-DDm_Z-WYrkkufRhltaUWJ6xikY
+    short-id: ""
+  server: kr1.chinablog.xyz
+  servername: www.liblib.art
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3d518f17-faf0-4d45-a8a7-cc096cb18272
+- name: 🇭🇰HK²_8|0.9MB/s|1%|YT|NF|D+|X|History|[原生|住宅]
+  password: ae5338ae-9a70-58c9-3d47-7d54a5675715
+  port: 5228
+  server: 1d603f3e-t9zts0-tc9wl2-py5w.cm4.oshuawei.com
+  sni: 1d603f3e-t9zts0-tc9wl2-py5w.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: ae5338ae-9a70-58c9-3d47-7d54a5675715
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹-NL⁰_1|0.5MB/s|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2087
+  server: 167.71.58.185
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/50.0.2661.102 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- name: 🇺🇸US²_4|1.0MB/s|0%|GPT⁺|GM|TK|NF|X|Succeed|[原生|机房]
+  password: 62f2374c-891b-11ef-a3f6-f23c9164ca5d
+  port: 15229
+  server: a5f27a19-tegxs0-tpaqgu-1smhu.cu.oshuawei.com
+  sni: a5f27a19-tegxs0-tpaqgu-1smhu.cu.oshuawei.com
+  tls: true
+  type: http
+  username: 62f2374c-891b-11ef-a3f6-f23c9164ca5d
+- name: 🇺🇸US²_5|0.7MB/s|0%|GPT⁺|NF|X|History|[广播|机房]
+  password: ""
+  port: 443
+  server: 181.215.52.30
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ""
+- client-fingerprint: chrome
+  name: 🇸🇪SE¹-DE⁰_1|0.8MB/s|GPT|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 155.212.230.30
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.87 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹-SE⁰_1|0.6MB/s|GPT⁺|YT|TK|NF|D+|X
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 51.195.44.182
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1610 Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- name: 🇸🇬SG¹-DE⁰_1|2.7MB/s|GPT|X
+  network: ws
+  port: 2053
+  server: www.crazydomains.com.au
+  servername: qyi.fqjd663.ggff.net
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8c4604ef-749c-4b56-adf1-7da405002a21
+  ws-opts:
+    headers:
+      Host: qyi.fqjd663.ggff.net
+    path: /
+  xudp: true
+- name: 🇭🇰HK²_9|0.7MB/s|1%|YT|NF|D+|X|History|[原生|住宅]
+  password: de629d50-1711-11ed-bd7c-f23c913c8d2b
+  port: 5228
+  server: b83d147e-tbdts0-tlpfci-1jdha.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: de629d50-1711-11ed-bd7c-f23c913c8d2b
+- name: 🇺🇸US²_6|0.6MB/s|0%|GPT⁺|GM|YT|TK|NF|X|History|[原生|机房]
+  password: a4c9b7cc-a816-11ed-9f65-f23c9164ca5d
+  port: 15229
+  server: 68a3e70f-t9zts0-tb592v-4lg6.cu.oshuawei.com
+  tls: true
+  type: http
+  username: a4c9b7cc-a816-11ed-9f65-f23c9164ca5d
+- client-fingerprint: chrome
+  name: 🇺🇸US¹-DE⁰_2|0.5MB/s|GM|YT|TK|NF|D+|X|[原生|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 77.110.119.35
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.99 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- down: 2000
+  name: 🇲🇴MO²_1|5.5MB/s|0%|GPT⁺|GM|YT-US|NF|D+|X|History|[广播|机房]
+  password: 9e0f72bb-7ad6-4383-994a-497569a94d74
+  port: 58
+  server: jpaws.ccwink.photos
+  skip-cert-verify: true
+  sni: moak.ccwink.cc
+  type: hysteria2
+  up: 2000
+- down: ""
+  fingerprint: ""
+  name: 🇫🇷FR²_2|1.3MB/s|GPT⁺|YT|TK|NF|D+|X|[原生|机房]
+  obfs: ""
+  obfs-password: ""
+  password: dongtaiwang.com
+  port: 41947
+  server: 163.172.113.118
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  type: hysteria2
+  up: ""
+- name: 🇭🇰HK²_10|0.5MB/s|1%|YT|NF|D+|X|History|[原生|住宅]
+  password: 3085fcf8-a69c-11ec-bd7c-f23c913c8d2b
+  port: 5228
+  server: fdce62f6-ta1og0-tnsc3a-1f0gu.cm4.oshuawei.com
+  sni: fdce62f6-ta1og0-tnsc3a-1f0gu.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 3085fcf8-a69c-11ec-bd7c-f23c913c8d2b
+- client-fingerprint: chrome
+  encryption: none
+  grpc-opts:
+    grpc-service-name: update
+  name: 🇸🇬SG²_1|6.1MB/s|3%|GM|YT|NF|D+|X
+  network: grpc
+  port: 10037
+  reality-opts:
+    public-key: wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE
+    short-id: 686c0ef0
+  server: sg2-r.link-t7.com
+  servername: s0.awsstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: EF3507AC-123A-4A39-9B4C-7D9BD69F8913
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇰🇷KR¹-LV⁰_1|1.4MB/s|10%|YT|D+|X
+  network: ws
+  port: 22105
+  server: 220.127.122.167
+  servername: sni.111000.dns.army
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: sni.111000.dns.army
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/45.0.2454.93 Safari/537.36
+    max-early-data: 2560
+    path: /?https://t.me/WangCai2🇨🇳
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹⁺_4|1.0MB/s|10%|X
+  network: ws
+  port: 2096
+  server: 162.159.152.252
+  servername: kalami-eew.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: df862b4c-2150-4b36-81ac-405036cf9ff6
+  ws-opts:
+    headers:
+      Host: kalami-eew.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹⁺_5|2.0MB/s|GPT|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 57.129.47.17
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.106 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  http-opts:
+    headers: {}
+    path:
+    - /
+  name: 🇳🇱NL²_1|0.6MB/s|0%|GPT⁺|TK|NF|D+|X|[广播|机房]
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: V6FabatADtcX7aO9KMjGCadJC4LuQ_5nRViab-z-nFQ
+    short-id: "23"
+  server: 94.249.175.39
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 629d2ccc-3a2a-4dd3-83d2-86b25fc8783e
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇸🇪SE¹-DE⁰_2|0.6MB/s|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 138.124.86.149
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹⁺_1|1.0MB/s|10%|TK|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 185.31.200.184
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹-DE⁰_2|2.2MB/s|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 212.34.153.206
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- name: 🇭🇰HK²_11|1.0MB/s|1%|YT|D+|X|Succeed|[原生|住宅]
+  password: d095ecc6-7b69-11eb-b77b-f23c913c8d2b
+  port: 5228
+  server: 6ee7a54a-t9zts0-tcmken-19les.cm4.oshuawei.com
+  sni: 6ee7a54a-t9zts0-tcmken-19les.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: d095ecc6-7b69-11eb-b77b-f23c913c8d2b
+- client-fingerprint: chrome
+  name: 🇰🇷KR¹-SG⁰_1|2.4MB/s|10%|GPT⁺|YT|NF|D+|X|[广播|机房]
+  network: ws
+  port: 10030
+  server: 61.80.187.206
+  servername: xfxl35a.node-edge.gfw.hidns.co
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 26524cce-d514-4014-a426-365fb266a14d
+  ws-opts:
+    headers:
+      Host: xfxl35a.node-edge.gfw.hidns.co
+    path: /danfeng
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹-DE⁰_3|0.6MB/s|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 185.235.131.40
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.3 (KHTML, like Gecko) Chrome/6.0.472.63 Safari/534.3
+    path: /trTelegram🇨🇳 @WangCai2
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US²_7|0.7MB/s|0%|GPT⁺|TK|X|History
+  port: 180
+  server: 82.198.246.250
+  type: vmess
+  udp: true
+  uuid: d13fc2f5-3e05-4795-81eb-44143a09e552
+- client-fingerprint: chrome
+  name: 🇫🇷FR¹-DE⁰_1|0.6MB/s|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 217.60.39.42
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.113 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- name: 🇭🇰HK²_12|0.6MB/s|1%|YT|NF|D+|X|Succeed|[原生|住宅]
+  password: 526a1128-7487-11ee-9bca-f23c913c8d2b
+  port: 5228
+  server: 9129c5a4-tbdts0-tpw4i4-1pckg.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 526a1128-7487-11ee-9bca-f23c913c8d2b
+- client-fingerprint: random
+  name: 🇸🇬SG¹-US⁰_3|5.9MB/s|GPT⁺|GM|YT|NF|D+|X|History|[广播|机房]
+  network: ws
+  port: 8443
+  server: www.wto.org
+  servername: c7dabe95.proxy-978.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  ws-opts:
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+    path: /?ed=2560
+- client-fingerprint: chrome
+  name: 🇨🇦CA¹-DE⁰_1|0.6MB/s|YT|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 23.173.104.209
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  name: 🇸🇬SG¹⁺_2|21.2MB/s|GM|NF|X
+  network: ws
+  port: 2053
+  server: 198.41.223.249
+  servername: kalami-eew.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: df862b4c-2150-4b36-81ac-405036cf9ff6
+  ws-opts:
+    headers:
+      Host: kalami-eew.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹⁺_6|2.0MB/s|YT|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 49.13.137.20
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.89 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- name: 🇨🇾CY²_1|1.1MB/s|GPT⁺|YT-NL|NF|X|History|[广播|机房]
+  obfs: salamander
+  obfs-password: cry_me_a_r1ver_2026
+  password: strong-secret-pass-777
+  port: 444
+  server: 45.12.134.57
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  type: hysteria2
+  udp: true
+- client-fingerprint: chrome
+  name: 🇰🇷KR¹-SG⁰_2|1.2MB/s|10%|GPT⁺|GM|YT|NF|D+|X|[广播|机房]
+  network: ws
+  port: 27017
+  server: 121.151.210.54
+  servername: xfxl35a.node-edge.gfw.hidns.co
+  tls: true
+  type: vless
+  udp: true
+  uuid: 26524cce-d514-4014-a426-365fb266a14d
+  ws-opts:
+    headers:
+      Host: xfxl35a.node-edge.gfw.hidns.co
+      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3 Build/HUAWEIFIG-LX3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /danfeng?ed=2560fp=chrome
+  xudp: true
+- name: 🇭🇰HK²_13|0.7MB/s|1%|YT|D+|X|[原生|住宅]
+  password: a2313fba-74a6-11ed-a8bf-f23c91cfbbc9
+  port: 5228
+  server: dff1e536-t9zts0-trg4wh-z65w.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: a2313fba-74a6-11ed-a8bf-f23c91cfbbc9
+- client-fingerprint: chrome
+  name: 🇺🇸US¹-SG⁰_1|0.5MB/s|10%|GPT⁺|GM|YT|TK|NF|D+|X
+  network: ws
+  port: 443
+  server: 64.23.137.172
+  servername: xfxl35a.node-edge.gfw.hidns.co
+  tls: true
+  type: vless
+  udp: true
+  uuid: 26524cce-d514-4014-a426-365fb266a14d
+  ws-opts:
+    headers:
+      Host: xfxl35a.node-edge.gfw.hidns.co
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36
+    path: /danfengfp=chrome
+  xudp: true
+- name: 🇺🇸US²_8|1.2MB/s|0%|GPT⁺|GM|YT|TK|NF|X|[原生|机房]
+  password: aafedc64-9c23-11ef-a79f-f23c91cfbbc9
+  port: 443
+  server: c160028b-tegxs0-tnfe2z-1s4hc.sj.hyhuawei.com
+  sni: c160028b-tegxs0-tnfe2z-1s4hc.sj.hyhuawei.com
+  tls: true
+  type: http
+  username: aafedc64-9c23-11ef-a79f-f23c91cfbbc9
+- client-fingerprint: chrome
+  name: 🇨🇦CA¹-NL⁰_1|0.8MB/s|YT|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 23.173.104.222
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 7.1; vivo 1716 Build/N2G47H) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.98 Mobile Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- name: 🇺🇸US²_9|1.1MB/s|0%|GPT⁺|YT|TK|NF|X|Succeed|[原生|机房]
+  password: 44e76f8c-7362-11ec-bb74-f23c9164ca5d
+  port: 15229
+  server: 3d0be4fa-tbdts0-tcu2kf-zn8y.cu.oshuawei.com
+  tls: true
+  type: http
+  username: 44e76f8c-7362-11ec-bb74-f23c9164ca5d
+- down: ""
+  fingerprint: ""
+  name: 🇬🇧GB²_1|1.4MB/s|11%|GPT⁺|YT|TK|NF|X|History|[广播|机房]
+  obfs: ""
+  obfs-password: ""
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  port: 443
+  server: vpn-uk-001.fastervpn.world
+  skip-cert-verify: true
+  sni: vpn-uk-001.fastervpn.world
+  type: hysteria2
+  up: ""
+- name: 🇺🇸US²_10|0.9MB/s|2%|GPT⁺|GM|YT|TK|NF|X|[原生|机房]
+  password: de629d50-1711-11ed-bd7c-f23c913c8d2b
+  port: 8443
+  server: 85f3768b-tegxs0-tlpfci-1jdha.sj.oshuawei.com
+  skip-cert-verify: true
+  sni: 85f3768b-tegxs0-tlpfci-1jdha.sj.oshuawei.com
+  type: anytls
+  udp: true
+- name: 🇩🇪DE²_1|0.8MB/s|0%|GPT⁺|YT-RU|TK|NF|D+|X|History|[广播|机房]
+  password: github.com/Alvin9999-newpac/fanqiang
+  port: 12855
+  server: 83.243.86.103
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  tfo: false
+  type: hysteria2
+- client-fingerprint: chrome
+  name: 🇷🇺RU¹-DE⁰_1|0.6MB/s|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 45.139.78.205
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: update
+  name: 🇸🇬SG²_2|6.1MB/s|3%|GM|YT|NF|D+|X
+  network: grpc
+  port: 10036
+  reality-opts:
+    public-key: wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE
+    short-id: 686c0ef0
+  server: sg1-r.link-t7.com
+  servername: s0.awsstatic.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: EF3507AC-123A-4A39-9B4C-7D9BD69F8913
+- down: ""
+  fingerprint: ""
+  name: 🇭🇰HK²_14|5.3MB/s|1%|YT|NF|D+|X|Succeed|[原生|住宅]
+  obfs: ""
+  obfs-password: ""
+  password: 110feae9-02d8-406f-9582-df63f4423aab
+  port: 20531
+  server: wyhk.xhl666.top
+  skip-cert-verify: true
+  sni: wyhk.xhl666.top
+  type: hysteria2
+  up: ""
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP²_1|5.0MB/s|1%|GPT⁺|YT-CN|NF|D+|X|History|[原生|机房]
+  port: 1443
+  reality-opts:
+    public-key: 0i_xAxYgSNx5NMpK2lOaWGS-CvAiD_LneYPO0MF0owo
+    short-id: 1a
+  server: t25.qifei.app
+  servername: www.amazon.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: b98d4c6e-6770-4a31-8256-a4750cdea0e7
+- name: 🇺🇸US²_11|1.3MB/s|0%|GPT⁺|TK|NF|X|Succeed|[原生|机房]
+  password: 6d56436c-150d-11f0-b0c8-f23c913c8d2b
+  port: 15229
+  server: e862c9f3-tbdts0-tg010c-1r7od.cu.oshuawei.com
+  tls: true
+  type: http
+  username: 6d56436c-150d-11f0-b0c8-f23c913c8d2b
+- client-fingerprint: random
+  name: 🇸🇬SG¹-US⁰_4|5.0MB/s|GPT⁺|GM|YT|NF|D+|X|History|[广播|机房]
+  network: ws
+  port: 2083
+  server: brazil.com
+  servername: c7dabe95.proxy-978.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  ws-opts:
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+    path: /?ed=2560
+- name: 🇭🇰HK²_15|0.7MB/s|1%|YT|NF|D+|X|[原生|住宅]
+  password: 0720c874-35e8-11ef-aa88-f23c913c8d2b
+  port: 5228
+  server: 89e9eedd-teisg0-tiv91g-1l0qa.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 0720c874-35e8-11ef-aa88-f23c913c8d2b
+- name: 🇭🇰HK²_16|0.8MB/s|1%|YT|D+|X|History|[原生|住宅]
+  password: a6ddfc37-05eb-11ed-af40-f23c91cfbbc9
+  port: 5228
+  server: 8ff74373-t9zts0-tkhmfr-1jm8i.cm4.oshuawei.com
+  sni: 8ff74373-t9zts0-tkhmfr-1jm8i.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: a6ddfc37-05eb-11ed-af40-f23c91cfbbc9
+- name: 🇫🇷FR²_3|0.8MB/s|GPT|YT|TK|NF|D+|X|History|[原生|机房]
+  password: dongtaiwang.com
+  port: 41273
+  server: 163.172.113.118
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  type: hysteria2
+  udp: true
+- client-fingerprint: chrome
+  name: 🇫🇷FR¹-DE⁰_2|0.7MB/s|TK|NF|X
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 31.59.120.206
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Moto G (5) Build/NPPS25.137-93-14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- auth: de8e0342-ea12-4f9d-bc2a-e62409e1913f
+  name: 🇭🇰HK²_17|2.0MB/s|0%|YT|NF|D+|X|History|[广播|机房]
+  obfs: salamander
+  obfs-password: sbE3r6694Lbhi2Jt
+  password: de8e0342-ea12-4f9d-bc2a-e62409e1913f
+  port: 20001
+  server: 66yun-link1.66jc.xyz
+  skip-cert-verify: true
+  sni: hkzz.66jc.xyz
+  type: hysteria2
+  udp: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹-NL⁰_2|1.4MB/s|GPT|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 65.21.105.99
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; TRT-LX2 Build/HUAWEITRT-LX2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/59.0.3071.125 Mobile Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹-DE⁰_4|0.6MB/s|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 77.105.139.166
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; TRT-LX3 Build/HUAWEITRT-LX3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- name: 🇸🇬SG¹-NL⁰_1|2.1MB/s|D+|X|[广播|机房]
+  network: ws
+  port: 2053
+  server: vpnchief.com
+  servername: qyi.fqjd663.ggff.net
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8c4604ef-749c-4b56-adf1-7da405002a21
+  ws-opts:
+    headers:
+      Host: qyi.fqjd663.ggff.net
+    path: /
+  xudp: true
+- name: 🇺🇸US²_12|1.0MB/s|0%|GPT⁺|GM|YT|TK|NF|X|[原生|机房]
+  password: 4729b4c8-1790-11eb-8684-f23c913c8d2b
+  port: 443
+  server: e4d5368d-tegxs0-ts40sw-14g76.sj.hyhuawei.com
+  sni: e4d5368d-tegxs0-ts40sw-14g76.sj.hyhuawei.com
+  tls: true
+  type: http
+  username: 4729b4c8-1790-11eb-8684-f23c913c8d2b
+- client-fingerprint: qq
+  encryption: none
+  flow: xtls-rprx-vision
+  http-opts:
+    headers: {}
+    path:
+    - /
+  name: 🇺🇸US²_13|0.6MB/s|44%|GPT⁺|GM|YT|NF|X|[广播|机房]
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 9ajY_OBOn5CCPnCJTPjxg6J3IWE8uJYAiWQvG9CBGjU
+    short-id: 00684d2eae2cdd16
+  server: 50.117.3.143
+  servername: apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: a0e4e8b6-0518-4f19-803e-eece71583392
+  xudp: true
+- name: 🇭🇰HK²_18|0.6MB/s|1%|YT|NF|D+|X|[原生|住宅]
+  password: c357a728-1211-11f0-9a65-f23c9164ca5d
+  port: 5228
+  server: 5a634490-teisg0-tw35ua-1m49t.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: c357a728-1211-11f0-9a65-f23c9164ca5d
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹⁺_7|0.5MB/s|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 194.76.173.184
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.106 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- name: 🇺🇸US²_14|0.6MB/s|0%|GPT⁺|YT|TK|NF|X|Succeed|[原生|机房]
+  password: a2313fba-74a6-11ed-a8bf-f23c91cfbbc9
+  port: 15229
+  server: 1b9e327b-t9zts0-trg4wh-z65w.cu.oshuawei.com
+  tls: true
+  type: http
+  username: a2313fba-74a6-11ed-a8bf-f23c91cfbbc9
+- client-fingerprint: random
+  name: 🇸🇬SG¹-US⁰_5|3.3MB/s|GPT⁺|GM|YT|NF|D+|X|History|[广播|机房]
+  network: ws
+  port: 8443
+  server: singapore.com
+  servername: c7dabe95.proxy-978.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  ws-opts:
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+    path: /?ed=2560
+- name: 🇺🇸US²_15|1.0MB/s|GPT⁺|GM|YT|TK|NF|X|[原生|机房]
+  password: 62b7824e-47dc-11ef-9f2d-f23c9164ca5d
+  port: 443
+  server: 8d1eb2ff-teisg0-tkp3tl-1s09x.sj.hyhuawei.com
+  sni: 8d1eb2ff-teisg0-tkp3tl-1s09x.sj.hyhuawei.com
+  tls: true
+  type: http
+  username: 62b7824e-47dc-11ef-9f2d-f23c9164ca5d
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹-DE⁰_5|0.8MB/s|YT|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 5.255.113.38
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹⁺_8|0.7MB/s|GPT|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 46.225.208.108
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.110 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- client-fingerprint: chrome
+  name: 🇺🇸US¹-SG⁰_2|1.9MB/s|10%|GPT⁺|GM|YT|TK|X|History
+  network: ws
+  port: 443
+  server: 64.186.232.95
+  servername: xfxl35a.node-edge.gfw.hidns.co
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 26524cce-d514-4014-a426-365fb266a14d
+  ws-opts:
+    headers:
+      Host: xfxl35a.node-edge.gfw.hidns.co
+    path: /danfeng
+- name: 🇫🇷FR²_4|0.6MB/s|GPT⁺|NF|X|History|[广播|机房]
+  password: ""
+  port: 8080
+  server: 194.195.87.167
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ""
+- name: 🇭🇰HK²_19|1.1MB/s|1%|YT|NF|D+|X|Succeed|[原生|住宅]
+  password: 22308988-8548-11ea-a22e-f23c91cfbbc9
+  port: 5228
+  server: b21cad55-t9zts0-tiaexf-ufc0.cm4.oshuawei.com
+  sni: b21cad55-t9zts0-tiaexf-ufc0.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 22308988-8548-11ea-a22e-f23c91cfbbc9
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇱🇻LV²_1|0.5MB/s|0%|GPT⁺|YT-RU|TK|D+|X
+  network: tcp
+  port: 2087
+  reality-opts:
+    public-key: 2_v1gQD7Jt4nTAeTOGQgN14rLXW3UefybJbSFmJ70io
+    short-id: e913db453ed55a98
+  server: 72.56.8.229
+  servername: avito.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4b056394-2f40-11f1-bffe-46c4782ac1a7
+  xudp: true
+- name: 🇺🇸US²_17|1.6MB/s|0%|GPT⁺|YT|TK|NF|X|[原生|机房]
+  password: dcccacba-fa44-11ef-8400-f23c9164ca5d
+  port: 15229
+  server: 5e6d6eea-tegxs0-tf681f-1j6h0.cu.oshuawei.com
+  sni: 5e6d6eea-tegxs0-tf681f-1j6h0.cu.oshuawei.com
+  tls: true
+  type: http
+  username: dcccacba-fa44-11ef-8400-f23c9164ca5d
+- name: 🇺🇸US²_16|1.5MB/s|0%|GPT⁺|GM|YT|TK|NF|X|Succeed|[原生|机房]
+  password: 03573f46-e944-11eb-a8bf-f23c91cfbbc9
+  port: 443
+  server: 0910d076-t9zts0-tee612-2r82.sj.oshuawei.com
+  tls: true
+  type: http
+  username: 03573f46-e944-11eb-a8bf-f23c91cfbbc9
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹-LV⁰_1|0.7MB/s|GPT|TK|NF|D+|X
+  network: ws
+  port: 2053
+  server: 151.242.69.214
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: sni.111000.v6.army
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; Redmi 4A Build/MMB29M; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.116 Mobile Safari/537.36
+    path: /%3Fhttps%3A//t.me/WangCai2%F0%9F%87%A8%F0%9F%87%B3
+  xudp: true
+- client-fingerprint: random
+  name: 🇸🇬SG¹-US⁰_6|5.0MB/s|GPT⁺|GM|YT|NF|D+|X|History|[广播|机房]
+  network: ws
+  port: 8443
+  server: www.gco.gov.qa
+  servername: c7dabe95.proxy-978.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  ws-opts:
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+    path: /?ed=2560
+- name: 🇳🇱NL²_2|1.9MB/s|8%|GPT⁺|YT|TK|NF|X|History|[广播|机房]
+  obfs: salamander
+  obfs-password: CvxXZnSth1bVJKGFP2cof4rI52ifHJ2W
+  password: rstnnl:7ltZBmta4ahLenTIoywBy3R1Z1PV7ZGf
+  port: 8932
+  server: nrealistic.nn-foto.ru
+  skip-cert-verify: true
+  sni: nrealistic.nn-foto.ru
+  type: hysteria2
+  udp: true
+- name: 🇩🇪DE¹⁺_9|0.9MB/s|TK|D+|X|Succeed|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 158.101.183.27
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  ws-opts:
+    headers:
+      Host: Koma-YT.PAGeS.Dev
+    path: /trTelegram🇨🇳+@WangCai2
+- name: 🇭🇰HK²_20|0.8MB/s|1%|YT|NF|X|[原生|住宅]
+  password: 45bc25b2-1a10-11ed-91c0-f23c91cfbbc9
+  port: 5228
+  server: b3c62336-t9zts0-tm23vf-1jk6u.cm4.oshuawei.com
+  sni: b3c62336-t9zts0-tm23vf-1jk6u.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 45bc25b2-1a10-11ed-91c0-f23c91cfbbc9
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹-DE⁰_6|0.7MB/s|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 212.34.152.202
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- name: 🇺🇸US²_18|0.9MB/s|0%|GPT⁺|GM|YT|TK|NF|X|[原生|机房]
+  password: 759bf004-6137-11ec-bd7c-f23c913c8d2b
+  port: 443
+  server: ac3dfede-tegxs0-thiwul-1gcq2.sj.hyhuawei.com
+  sni: ac3dfede-tegxs0-thiwul-1gcq2.sj.hyhuawei.com
+  tls: true
+  type: http
+  username: 759bf004-6137-11ec-bd7c-f23c913c8d2b
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹⁺_10|0.9MB/s|GPT|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 57.129.63.30
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.117 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  ech-opts:
+    enable: true
+    query-server-name: encryptedsni.com
+  name: 🇯🇵JP¹-SG⁰_1|1.6MB/s|10%|YT|X|History|[广播|机房]
+  network: ws
+  port: 443
+  server: 5.34.222.227
+  servername: ynwta9.api-edge.fgfw.qzz.io
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 26524cce-d514-4014-a426-365fb266a14d
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: ynwta9.api-edge.fgfw.qzz.io
+    max-early-data: 2560
+    path: /danfeng
+- client-fingerprint: chrome
+  name: 🏴‍☠_2🇰🇷KR_1|3.4MB/s|X
+  network: ws
+  port: 27015
+  server: 59.29.161.191
+  servername: xfxl35a.node-edge.gfw.hidns.co
+  tls: true
+  type: vless
+  udp: true
+  uuid: 26524cce-d514-4014-a426-365fb266a14d
+  ws-opts:
+    headers:
+      Host: xfxl35a.node-edge.gfw.hidns.co
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/54.0.2840.99 Safari/537.36
+    path: /danfeng?ed=2560fp=chromefp=chrome
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇬SG¹⁺_3|5.2MB/s|YT|X
+  network: ws
+  port: 2083
+  server: 104.18.34.30
+  servername: kalami-eew.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: df862b4c-2150-4b36-81ac-405036cf9ff6
+  ws-opts:
+    headers:
+      Host: kalami-eew.pages.dev
+    path: /
+  xudp: true
+- name: 🇫🇷FR¹⁺_1|2.5MB/s|10%|GPT⁺|YT|TK|D+|X|[广播|机房]
+  password: github.com/Alvin9999-newpac/fanqiang
+  port: 38563
+  server: 83.243.86.103
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  tfo: false
+  type: hysteria2
+- alpn:
+  - h3
+  auth_str: dongtaiwang.com
+  down: "1000"
+  name: 🇩🇪DE²_2|1.6MB/s|0%|GPT⁺|YT-CN|TK|NF|D+|X|History|[广播|商宽]
+  obfs: ""
+  port: 54177
+  protocol: ""
+  server: 5.83.129.90
+  skip-cert-verify: true
+  sni: apple.com
+  type: hysteria
+  up: "500"
+- name: 🇺🇸US²_19|0.7MB/s|0%|GPT⁺|GM|YT|TK|NF|X|History|[原生|机房]
+  password: 3f514ea2-4662-11ed-a8bf-f23c91cfbbc9
+  port: 15229
+  server: 44f07857-t9zts0-tb5rbt-1kcpe.cu.oshuawei.com
+  tls: true
+  type: http
+  username: 3f514ea2-4662-11ed-a8bf-f23c91cfbbc9
+- client-fingerprint: chrome
+  name: 🇰🇷KR¹-SG⁰_3|1.2MB/s|10%|GPT⁺|GM|X|Succeed
+  network: ws
+  port: 11032
+  server: 14.33.75.54
+  servername: xfxl35a.node-edge.gfw.hidns.co
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 26524cce-d514-4014-a426-365fb266a14d
+  ws-opts:
+    headers:
+      Host: xfxl35a.node-edge.gfw.hidns.co
+    path: /danfeng
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹-DE⁰_7|0.6MB/s|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 89.125.78.74
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- name: 🇭🇰HK²_21|0.8MB/s|1%|YT|NF|D+|X|History|[原生|住宅]
+  password: 6e8482fb-1f9b-11ed-af5f-f23c91cfbbc9
+  port: 5228
+  server: 515931c2-t9zts0-tkka1f-1k25p.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 6e8482fb-1f9b-11ed-af5f-f23c91cfbbc9
+- client-fingerprint: chrome
+  name: 🇸🇪SE¹-DE⁰_3|0.5MB/s|TK|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 5.144.179.208
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/50.0.2661.102 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- name: 🇭🇰HK²_22|0.7MB/s|1%|YT|NF|D+|X|History|[原生|住宅]
+  password: aafedc64-9c23-11ef-a79f-f23c91cfbbc9
+  port: 5228
+  server: 92c540e6-ta1og0-tnfe2z-1s4hc.cm4.oshuawei.com
+  sni: 92c540e6-ta1og0-tnfe2z-1s4hc.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: aafedc64-9c23-11ef-a79f-f23c91cfbbc9
+- name: 🇺🇸US²_20|1.1MB/s|0%|GPT⁺|GM|TK|NF|X|Succeed|[原生|机房]
+  password: e4499a62-0cfe-11eb-ad8c-f23c9164ca5d
+  port: 15229
+  server: e9126d88-tcxds0-tpftcp-13x18.cu.oshuawei.com
+  tls: true
+  type: http
+  username: e4499a62-0cfe-11eb-ad8c-f23c9164ca5d
+- name: 🇺🇸US²_21|0.9MB/s|2%|GPT⁺|GM|YT|TK|NF|X|[原生|机房]
+  password: f609abb4-ed17-11ee-9fa2-f23c9164ca5d
+  port: 8443
+  server: f05f976e-teisg0-txfm0f-1qxa1.sj.oshuawei.com
+  skip-cert-verify: true
+  sni: f05f976e-teisg0-txfm0f-1qxa1.sj.oshuawei.com
+  type: anytls
+  udp: true
+- name: 🇺🇸US²_22|3.2MB/s|3%|GPT⁺|GM|YT|TK|NF|D+|X|Succeed|[广播|机房]
+  password: ""
+  port: 8443
+  server: 89.208.248.187
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ""
+- name: 🇺🇸US²_23|0.5MB/s|0%|GPT⁺|TK|NF|X|History|[原生|机房]
+  password: 3437f34e-1b77-11eb-8684-f23c913c8d2b
+  port: 15229
+  server: ce89ba31-tbbz40-tlm64c-xm0q.cu.oshuawei.com
+  tls: true
+  type: http
+  username: 3437f34e-1b77-11eb-8684-f23c913c8d2b
+- client-fingerprint: chrome
+  encryption: none
+  grpc-opts:
+    grpc-service-name: update
+  name: 🇯🇵JP²_2|5.4MB/s|0%|GM|YT|NF|D+|X|[广播|机房]
+  network: grpc
+  port: 10032
+  reality-opts:
+    public-key: wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE
+    short-id: 686c0ef0
+  server: jp2-r.link-t7.com
+  servername: s0.awsstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: EF3507AC-123A-4A39-9B4C-7D9BD69F8913
+  xudp: true
+- name: 🇭🇰HK²_23|0.9MB/s|1%|YT|NF|D+|X|[原生|住宅]
+  password: bd515574-3b10-11ee-ac14-f23c9164ca5d
+  port: 5228
+  server: 440725c0-teisg0-tu0ezx-1m7l4.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: bd515574-3b10-11ee-ac14-f23c9164ca5d
+- client-fingerprint: chrome
+  ech-opts:
+    enable: true
+    query-server-name: encryptedsni.com
+  name: 🇰🇷KR¹-SG⁰_4|1.6MB/s|10%|GPT⁺|GM|YT|TK-US|NF|D+|X|History|[广播|机房]
+  network: ws
+  port: 12300
+  server: 222.106.183.207
+  servername: ynwta9.api-edge.fgfw.qzz.io
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 26524cce-d514-4014-a426-365fb266a14d
+  ws-opts:
+    headers:
+      Host: ynwta9.api-edge.fgfw.qzz.io
+    path: /danfeng?ed=2560
+- client-fingerprint: chrome
+  name: 🇵🇱PL¹-DE⁰_1|0.6MB/s|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 31.133.0.103
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (X11; U; Linux x86_64; en-US) AppleWebKit/533.2 (KHTML, like Gecko) Chrome/5.0.342.1 Safari/533.2
+    path: /trTelegram🇨🇳 @WangCai2
+- name: 🇺🇸US²_24|1.6MB/s|0%|GPT⁺|GM|YT|NF|D+|X|History|[原生|住宅]
+  password: ""
+  port: 443
+  server: 24.225.10.211
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ""
+- name: 🇺🇸US²_25|1.0MB/s|0%|GPT⁺|GM|YT|TK|NF|X|[原生|机房]
+  password: 5a4c13ae-6673-11ee-a149-f23c9164ca5d
+  port: 443
+  server: bb3af144-teisg0-thqfo9-1lkbs.sj.hyhuawei.com
+  sni: bb3af144-teisg0-thqfo9-1lkbs.sj.hyhuawei.com
+  tls: true
+  type: http
+  username: 5a4c13ae-6673-11ee-a149-f23c9164ca5d
+- name: 🇭🇰HK²_24|0.7MB/s|1%|YT|NF|D+|X|[原生|住宅]
+  password: ecfab6c8-df5b-11ed-98a7-f23c913c8d2b
+  port: 5228
+  server: 2b35f6e1-t9zts0-tn57fp-5ifr.cm4.oshuawei.com
+  sni: 2b35f6e1-t9zts0-tn57fp-5ifr.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: ecfab6c8-df5b-11ed-98a7-f23c913c8d2b
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹⁺_11|0.5MB/s|GPT|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 209.38.254.20
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/45.0.2454.93 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  encryption: none
+  grpc-opts:
+    grpc-service-name: vless-grpc-reality
+  name: 🇩🇪DE²_3|2.7MB/s|30%|GPT⁺|YT|TK|NF|X|Succeed|[原生|机房]
+  network: grpc
+  port: 8082
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ""
+  server: 89.163.154.213
+  servername: id.vk.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f6808c62-cfe0-438c-aae6-44fe6ef51e47
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹-DE⁰_8|2.4MB/s|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 45.66.160.10
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  http-opts:
+    headers: {}
+    path:
+    - /
+  name: 🇷🇺RU²_1|0.9MB/s|YT|X|[原生|机房]
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: LVLC9gVIWMnhY40dxLLvBnxMxPsX4tgSkaEGjWbfERM
+    short-id: "52356565757846"
+  server: 147.45.160.179
+  servername: rockcult.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8ae7b082-8ada-4352-a66e-c0ab7e48d3ed
+  xudp: true
+- name: 🇸🇬SG¹-DE⁰_2|1.7MB/s|YT|NF|D+|X
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 443
+  server: 34.143.159.175
+  skip-cert-verify: true
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- client-fingerprint: chrome
+  ech-opts:
+    enable: true
+    query-server-name: encryptedsni.com
+  name: 🇰🇷KR¹-SG⁰_5|1.6MB/s|10%|GPT⁺|GM|YT|NF|D+|X|[广播|机房]
+  network: ws
+  port: 30005
+  server: 183.104.118.33
+  servername: xfxl35a.node-edge.gfw.hidns.co
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 26524cce-d514-4014-a426-365fb266a14d
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: xfxl35a.node-edge.gfw.hidns.co
+    max-early-data: 2560
+    path: /danfeng
+- name: 🇷🇴RO²_1|1.3MB/s|GPT⁺|TK|NF|X|History|[原生|机房]
+  password: ""
+  port: 9002
+  server: 193.176.84.16
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ""
+- client-fingerprint: chrome
+  name: 🇰🇷KR¹-LV⁰_2|1.7MB/s|GPT|NF|D+|X
+  network: ws
+  port: 10003
+  server: 220.127.122.167
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: sni.111000.dns.army
+      User-Agent: Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.112 Safari/537.36
+    path: /%3Fhttps%3A//t.me/WangCai2%F0%9F%87%A8%F0%9F%87%B3
+  xudp: true
+- name: 🇭🇰HK²_25|0.8MB/s|1%|YT|D+|X|[原生|住宅]
+  password: 47e91fb6-25b8-df52-bc18-3cdc8548192f
+  port: 5228
+  server: cb10aba0-tegxs0-tfvdyb-81nv.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 47e91fb6-25b8-df52-bc18-3cdc8548192f
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹-DE⁰_9|0.5MB/s|GPT|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 185.31.200.5
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇬SG¹⁺_4|4.4MB/s|GPT|YT|X
+  network: ws
+  port: 2083
+  server: 104.18.38.196
+  servername: kalami-eew.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: df862b4c-2150-4b36-81ac-405036cf9ff6
+  ws-opts:
+    headers:
+      Host: kalami-eew.pages.dev
+    path: /
+  xudp: true
+- client-fingerprint: qq
+  encryption: none
+  flow: xtls-rprx-vision
+  http-opts:
+    headers: {}
+    path:
+    - /
+  name: 🇷🇺RU²_2|0.8MB/s|YT|X|[原生|机房]
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: 92bt1gYq9EAz3SSOtKDrmqnbetNcaStEDicwrFg0_Rc
+    short-id: ""
+  server: ru.skytunnel.pw
+  servername: ads.x5.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 320f370f-2302-475d-8bb3-379ee7a9a9b3
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US⁻¹_1|1.2MB/s|GM|YT|TK|NF|D+|[原生|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 104.168.82.140
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.79 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹⁺_12|10.3MB/s|GPT|YT|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 204.168.184.107
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- client-fingerprint: chrome
+  encryption: none
+  grpc-opts:
+    grpc-service-name: update
+  name: 🇯🇵JP²_3|16.1MB/s|0%|GM|YT|NF|D+|X|[广播|机房]
+  network: grpc
+  port: 10031
+  reality-opts:
+    public-key: wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE
+    short-id: 686c0ef0
+  server: jp1-r.link-t7.com
+  servername: s0.awsstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: EF3507AC-123A-4A39-9B4C-7D9BD69F8913
+  xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇨🇾CY²_2|0.6MB/s|GPT⁺|YT-RU|TK|NF|X|History|[广播|机房]
+  port: 46110
+  reality-opts:
+    public-key: 7q3_m65wkw4AlZ0tk2SGw5PQePvYPh2kaU-UCkHUb2g
+    short-id: 5e
+  server: 185.153.181.118
+  servername: www.deepl.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6ec3c298-1058-43bd-81e3-54b155c4ae21
+- name: 🇺🇸US²_26|0.8MB/s|0%|GPT⁺|GM|TK|NF|X|History|[原生|机房]
+  password: bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b
+  port: 15229
+  server: 895d9b70-tbbz40-thpx3l-141tv.cu.oshuawei.com
+  tls: true
+  type: http
+  username: bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b
+- client-fingerprint: qq
+  encryption: none
+  grpc-opts:
+    grpc-service-name: UpdateService
+  name: 🇳🇱NL²_3|3.8MB/s|0%|GPT⁺|YT-RU|TK|NF|D+|X|[广播|机房]
+  network: grpc
+  port: 2083
+  reality-opts:
+    public-key: J6NuOlIq3ypdTFc1TMhDDKmF8BWPnNWZq1EkxD7K-lQ
+    short-id: 6da16b1335651b38
+  server: 72.56.123.17
+  servername: apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: a0e4e8b6-0518-4f19-803e-eece71583392
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  grpc-opts:
+    grpc-service-name: vless-grpc-reality
+  name: 🇩🇪DE²_4|0.5MB/s|30%|GPT⁺|YT|TK|NF|X|[原生|机房]
+  network: grpc
+  port: 8082
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ""
+  server: 89.163.154.212
+  servername: id.vk.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f6808c62-cfe0-438c-aae6-44fe6ef51e47
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇬SG¹-TR⁰_1|5.3MB/s|GPT⁺|GM|NF|D+|X|[广播|机房]
+  network: ws
+  port: 443
+  server: 172.64.155.209
+  servername: harmony-501.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3c36eadb-747a-4166-8db0-23fec9883ea2
+  ws-opts:
+    headers:
+      Host: harmony-501.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36
+    path: /socks5://128.140.46.169:13482
+  xudp: true
+- name: 🇺🇸US²_27|2.1MB/s|2%|GPT⁺|GM|YT|TK|X|[原生|机房]
+  password: 847c03b2-0a9d-11eb-a8bf-f23c91cfbbc9
+  port: 8443
+  server: 3c382380-teisg0-tgr32b-wj6v.sj.oshuawei.com
+  skip-cert-verify: true
+  sni: 3c382380-teisg0-tgr32b-wj6v.sj.oshuawei.com
+  type: anytls
+  udp: true
+- name: 🇺🇸US²_28|1.1MB/s|0%|GPT⁺|GM|YT|TK|X|[原生|机房]
+  password: 62b7824e-47dc-11ef-9f2d-f23c9164ca5d
+  port: 15229
+  server: 9bbbcc67-teisg0-tkp3tl-1s09x.cu.oshuawei.com
+  tls: true
+  type: http
+  username: 62b7824e-47dc-11ef-9f2d-f23c9164ca5d
+- name: 🇭🇰HK²_26|1.1MB/s|1%|YT|NF|D+|X|Succeed|[原生|住宅]
+  password: 1b9c460e-f026-11ef-b737-f23c91cfbbc9
+  port: 5228
+  server: 5be51bbf-tbbz40-tbeopq-1s0a7.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 1b9c460e-f026-11ef-b737-f23c91cfbbc9
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇻🇳VN²_1|0.5MB/s|GPT⁺|YT-CN|NF|D+|X|[原生|商宽]
+  network: tcp
+  port: 443
+  server: s226.okgg.top
+  servername: a6bas226.okgg.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8f8ccdc5-fe99-38d7-a8a6-422f8c88ef0a
+  xudp: true
+- name: 🇭🇰HK²_27|0.6MB/s|1%|YT|D+|X|[原生|住宅]
+  password: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
+  port: 5228
+  server: c98ba314-ta1og0-tbao5v-gacy.cm4.oshuawei.com
+  sni: c98ba314-ta1og0-tbao5v-gacy.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
+- name: 🇺🇸US²_29|1.0MB/s|0%|GPT⁺|GM|YT|TK|NF|X|[原生|机房]
+  password: 47e91fb6-25b8-df52-bc18-3cdc8548192f
+  port: 15229
+  server: 45ada41e-tegxs0-tfvdyb-81nv.cu.oshuawei.com
+  sni: 45ada41e-tegxs0-tfvdyb-81nv.cu.oshuawei.com
+  tls: true
+  type: http
+  username: 47e91fb6-25b8-df52-bc18-3cdc8548192f
+- client-fingerprint: chrome
+  name: 🇷🇺RU¹-DE⁰_2|0.6MB/s|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 185.211.170.101
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.3 (KHTML, like Gecko) Chrome/6.0.472.63 Safari/534.3
+    path: /trTelegram🇨🇳+@WangCai2
+- name: 🏴‍☠_3🇺🇸US²_20|0.5MB/s|X|History
+  password: gs4BXwT6SW
+  port: 10988
+  server: 154.26.192.123
+  skip-cert-verify: false
+  tls: false
+  type: http
+  username: fQ67Dpe5dU
+- client-fingerprint: qq
+  encryption: none
+  grpc-opts:
+    grpc-service-name: UpdateService
+  name: 🇰🇿KZ²_1|1.3MB/s|0%|GPT⁺|YT-RU|NF|X|[广播|商宽]
+  network: grpc
+  port: 2083
+  reality-opts:
+    public-key: J6NuOlIq3ypdTFc1TMhDDKmF8BWPnNWZq1EkxD7K-lQ
+    short-id: 6da16b1335651b38
+  server: kz.appav.online
+  servername: apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: a0e4e8b6-0518-4f19-803e-eece71583392
+  xudp: true
+- name: 🇨🇾CY²_3|1.0MB/s|GPT⁺|YT-NL|NF|X|History|[广播|机房]
+  obfs: salamander
+  obfs-password: cry_me_a_r1ver_2026
+  password: strong-secret-pass-777
+  port: 444
+  server: 45.82.245.37
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  type: hysteria2
+  udp: true
+- client-fingerprint: ios
+  flow: xtls-rprx-vision
+  name: 🇰🇷KR²_2|4.7MB/s|2%|GPT⁺|GM|YT|NF|X|Succeed|[广播|商宽]
+  network: tcp
+  port: 9090
+  reality-opts:
+    public-key: ODzKAEHv91mzcUNt-DDm_Z-WYrkkufRhltaUWJ6xikY
+    short-id: ""
+  server: kr1.chinablog.xyz
+  servername: www.liblib.art
+  tls: true
+  type: vless
+  udp: true
+  uuid: 360f1d71-f8dd-4c71-aa4f-347486312dca
+- name: 🇭🇰HK²_28|1.4MB/s|1%|YT|NF|D+|X|History|[原生|住宅]
+  password: 6d4abac0-86e6-11ef-83cc-f23c913c8d2b
+  port: 5228
+  server: 4535274c-tcxds0-td1l1t-1s824.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 6d4abac0-86e6-11ef-83cc-f23c913c8d2b
+- client-fingerprint: chrome
+  name: 🇸🇪SE¹-DE⁰_4|0.8MB/s|GPT|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 31.56.197.90
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.67 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  name: 🇨🇦CA¹-DE⁰_2|4.1MB/s|YT|NF|D+|X|History|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 23.173.104.229
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹-DE⁰_10|1.1MB/s|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 164.90.192.188
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1610 Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- name: 🇳🇱NL²_4|0.7MB/s|55%|GPT⁺|YT|NF|X|History|[广播|机房]
+  password: ""
+  port: 9002
+  server: 84.17.47.126
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ""
+- name: 🇭🇰HK²_29|0.6MB/s|1%|YT|NF|D+|X|[原生|住宅]
+  password: d70a9508-5477-11ef-bf61-f23c913c8d2b
+  port: 5228
+  server: 87e4e7b2-t9zts0-tcj3xn-1o20w.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: d70a9508-5477-11ef-bf61-f23c913c8d2b
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹-GB⁰_1|0.7MB/s|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 46.62.164.80
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1610 Build/MMB29M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- name: 🇺🇸US²_30|0.5MB/s|0%|GPT⁺|YT|TK|NF|X|Succeed|[原生|机房]
+  password: 92bd8c68-6434-11ee-b644-f23c91cfbbc9
+  port: 15229
+  server: db985b73-t9zts0-tonrqx-1khwf.cu.oshuawei.com
+  tls: true
+  type: http
+  username: 92bd8c68-6434-11ee-b644-f23c91cfbbc9
+- cipher: chacha20-ietf
+  name: 🇭🇰HK²_30|0.6MB/s|X
+  password: asd123456
+  port: 8388
+  server: 103.141.221.124
+  tfo: false
+  type: ss
+- client-fingerprint: chrome
+  name: 🇺🇸US¹-DE⁰_3|0.9MB/s|GM|YT|TK|NF|D+|X|History|[原生|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 31.57.63.63
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.99 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  name: 🇰🇷KR¹-SG⁰_6|1.1MB/s|10%|GPT⁺|GM|YT|NF|X|History
+  network: ws
+  port: 20000
+  server: 121.158.68.235
+  servername: xfxl35a.node-edge.gfw.hidns.co
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 26524cce-d514-4014-a426-365fb266a14d
+  ws-opts:
+    headers:
+      Host: xfxl35a.node-edge.gfw.hidns.co
+    path: /danfeng
+- name: 🇲🇴MO²_2|4.8MB/s|0%|GPT⁺|GM|YT-US|NF|D+|X|History|[广播|机房]
+  password: 9e0f72bb-7ad6-4383-994a-497569a94d74
+  port: 58
+  server: jpaws.ccwink.photos
+  skip-cert-verify: true
+  sni: jpaws.ccwink.photos
+  type: hysteria2
+  udp: true
+- name: 🇩🇪DE²_5|0.6MB/s|0%|GPT⁺|YT|D+|X|History|[原生|住宅]
+  password: ""
+  port: 443
+  server: 80.149.142.142
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ""
+- name: 🇺🇸US²_31|1.3MB/s|0%|GPT⁺|GM|TK|NF|X|Succeed|[原生|机房]
+  password: 0fcf5a7a-e1b7-11ec-a352-f23c91cfbbc9
+  port: 15229
+  server: af51046a-tbdts0-tq9o8d-1d3bw.cu.oshuawei.com
+  tls: true
+  type: http
+  username: 0fcf5a7a-e1b7-11ec-a352-f23c91cfbbc9
+- client-fingerprint: chrome
+  name: 🇰🇷KR¹-SG⁰_7|0.9MB/s|10%|GPT⁺|X|History
+  network: ws
+  port: 16923
+  server: 203.251.64.95
+  tls: true
+  type: vless
+  udp: true
+  uuid: 26524cce-d514-4014-a426-365fb266a14d
+  ws-opts:
+    headers:
+      Host: xfxl35a.node-edge.gfw.hidns.co
+      User-Agent: Mozilla/5.0 (Linux; Android 7.1; Mi A1 Build/N2G47H) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.83 Mobile Safari/537.36
+    path: /danfeng
+  xudp: true
+- name: 🏴‍☠_4🏴‍☠_252.74.26.202:8080|14.2MB/s|X|History
+  password: ""
+  port: 8080
+  server: 52.74.26.202
+  skip-cert-verify: true
+  tls: false
+  type: http
+  username: ""
+- client-fingerprint: chrome
+  name: 🇫🇷FR¹-DE⁰_3|1.0MB/s|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 194.116.217.63
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹⁺_13|1.0MB/s|GPT⁺|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 46.62.192.22
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.89 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- name: 🇯🇵JP²_4|1.5MB/s|2%|GPT⁺|GM|YT|NF|X|History|[广播|机房]
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  port: 443
+  server: vpn-jp-002.fastervpn.world
+  skip-cert-verify: true
+  sni: vpn-jp-002.fastervpn.world
+  type: hysteria2
+- name: 🇺🇸US²_32|1.3MB/s|0%|GPT⁺|YT|TK|NF|X|[原生|机房]
+  password: 5f091cbe-fb34-11ea-9777-f23c9164ca5d
+  port: 15229
+  server: b1a85f05-teisg0-tiuovf-v3c2.cu.oshuawei.com
+  sni: b1a85f05-teisg0-tiuovf-v3c2.cu.oshuawei.com
+  tls: true
+  type: http
+  username: 5f091cbe-fb34-11ea-9777-f23c9164ca5d
+- client-fingerprint: chrome
+  name: 🇰🇷KR¹-LV⁰_3|2.0MB/s|10%|GPT|GM|X
+  network: ws
+  port: 22105
+  server: 220.127.122.167
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: sni.111000.dns.army
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.110 Safari/537.36
+    path: /%3Fhttps%3A//t.me/WangCai2%F0%9F%87%A8%F0%9F%87%B3
+  xudp: true
+- name: 🇺🇸US²_33|1.2MB/s|0%|GPT⁺|YT|TK|NF|X|History|[原生|机房]
+  password: d70a9508-5477-11ef-bf61-f23c913c8d2b
+  port: 15229
+  server: 0ad1e07c-t9zts0-tcj3xn-1o20w.cu.oshuawei.com
+  tls: true
+  type: http
+  username: d70a9508-5477-11ef-bf61-f23c913c8d2b
+- alterId: "0"
+  cipher: auto
+  name: 🏴‍☠_5🏴‍☠_2🔴🇸🇬[🎬🤖📺🔍]_github.com/Ruk1ng001_6b9cf18b|0.7MB/s|X|History
+  network: tcp
+  port: 60041
+  server: sg0112.lv1.zero1890.com
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 813fbbe3-4679-4a7f-afd3-c2e5319b5e3b
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹-DE⁰_11|0.5MB/s|YT|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 91.84.127.163
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.91 Mobile Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- name: 🇺🇸US²_34|1.3MB/s|2%|GPT⁺|GM|YT|TK|NF|X|[原生|机房]
+  password: 1469e09e-027c-11ec-a0fc-f23c913c8d2b
+  port: 8443
+  server: 432df4d5-tegxs0-to8xn3-l4nv.sj.oshuawei.com
+  skip-cert-verify: true
+  sni: 432df4d5-tegxs0-to8xn3-l4nv.sj.oshuawei.com
+  type: anytls
+  udp: true
+- name: 🇺🇸US²_35|0.8MB/s|2%|GPT|GM|YT|TK|NF|X|[原生|机房]
+  password: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
+  port: 8443
+  server: 6190b403-teisg0-tg0j4k-gacy.sj.oshuawei.com
+  skip-cert-verify: true
+  sni: 6190b403-teisg0-tg0j4k-gacy.sj.oshuawei.com
+  type: anytls
+  udp: true
+- name: 🇫🇮FI²_1|1.1MB/s|GPT|TK|X|[广播|机房]
+  password: ""
+  port: 443
+  server: 135.181.1.73
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ""
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  http-opts:
+    headers: {}
+    path:
+    - /
+  name: 🇩🇪DE²_6|0.7MB/s|0%|GPT|X
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: V6FabatADtcX7aO9KMjGCadJC4LuQ_5nRViab-z-nFQ
+    short-id: "23"
+  server: germany.pineappled.org
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 629d2ccc-3a2a-4dd3-83d2-86b25fc8783e
+  xudp: true
+- down: ""
+  fingerprint: ""
+  name: 🇸🇬SG²_3|0.5MB/s|3%|GPT⁺|GM|YT|NF|X|History|[广播|机房]
+  obfs: ""
+  obfs-password: ""
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  port: 443
+  server: vpn-sg-003.fastervpn.world
+  skip-cert-verify: true
+  sni: vpn-sg-003.fastervpn.world
+  type: hysteria2
+  up: ""
+- name: 🇭🇰HK²_31|1.1MB/s|1%|YT|NF|D+|X|Succeed|[原生|住宅]
+  password: adbd0a82-3336-11ed-bd7c-f23c913c8d2b
+  port: 5228
+  server: 3a6a65fe-ta1og0-truoje-1uni.cm4.oshuawei.com
+  sni: 3a6a65fe-ta1og0-truoje-1uni.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: adbd0a82-3336-11ed-bd7c-f23c913c8d2b
+- client-fingerprint: chrome
+  name: 🇸🇪SE¹-NL⁰_1|0.7MB/s|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 45.38.143.139
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- down: ""
+  fingerprint: ""
+  name: 🇹🇼TW²_3|1.2MB/s|GPT⁺|GM|YT|NF|D+|X|History|[原生|住宅]
+  obfs: ""
+  obfs-password: ""
+  password: 9e0f72bb-7ad6-4383-994a-497569a94d74
+  port: 30102
+  server: tw.ccwink.cc
+  skip-cert-verify: true
+  sni: tw.ccwink.cc
+  type: hysteria2
+  up: ""
+- client-fingerprint: chrome
+  name: 🇹🇷TR¹-DE⁰_1|0.6MB/s|GM|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 155.103.71.153
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹⁺_14|0.5MB/s|GPT|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 51.89.23.69
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- name: 🇭🇰HK²_32|1.6MB/s|1%|YT|NF|D+|X|History|[原生|住宅]
+  password: 989aa406-ea9b-11ef-97da-f23c91cfbbc9
+  port: 5228
+  server: 43cf8dcd-t9zts0-tcc9uq-1rnrp.cm4.oshuawei.com
+  sni: 43cf8dcd-t9zts0-tcc9uq-1rnrp.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 989aa406-ea9b-11ef-97da-f23c91cfbbc9
+- client-fingerprint: random
+  name: 🇸🇬SG¹-US⁰_7|6.5MB/s|GPT⁺|GM|YT|NF|X|History|[广播|机房]
+  network: ws
+  port: 443
+  server: www.gov.se
+  servername: c7dabe95.proxy-978.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  ws-opts:
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+    path: /?ed=2560
+- name: 🇺🇸US²_36|1.1MB/s|0%|GPT⁺|TK|NF|X|History|[原生|机房]
+  password: 62f2374c-891b-11ef-a3f6-f23c9164ca5d
+  port: 15229
+  server: c2bb68ac-tbbz40-tpaqgu-1smhu.cu.oshuawei.com
+  tls: true
+  type: http
+  username: 62f2374c-891b-11ef-a3f6-f23c9164ca5d
+- client-fingerprint: chrome
+  name: 🇸🇪SE¹-GB⁰_1|0.7MB/s|10%|GPT|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 94.183.235.219
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- name: 🇭🇰HK²_33|0.9MB/s|1%|YT|NF|D+|X|History|[原生|住宅]
+  password: 5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b
+  port: 5228
+  server: ef3a7852-t9zts0-tcop2n-tl32.cm4.oshuawei.com
+  sni: ef3a7852-t9zts0-tcop2n-tl32.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b
+- name: 🇭🇰HK²_34|0.8MB/s|1%|YT|NF|D+|X|Succeed|[原生|住宅]
+  password: 8f7cb770-1305-11ee-b107-f23c91cfbbc9
+  port: 5228
+  server: e63dc03b-t9zts0-tg8syu-1nyy5.cm4.oshuawei.com
+  sni: e63dc03b-t9zts0-tg8syu-1nyy5.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 8f7cb770-1305-11ee-b107-f23c91cfbbc9
+- name: 🇳🇱NL²_5|0.9MB/s|33%|GPT⁺|YT-RU|TK|NF|D+|X|Succeed|[广播|机房]
+  password: ""
+  port: 8443
+  server: 146.103.33.227
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ""
+- client-fingerprint: chrome
+  name: 🇺🇸US¹⁺_1|1.5MB/s|X
+  network: ws
+  port: 443
+  server: 104.19.56.5
+  servername: kalami-eew.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: df862b4c-2150-4b36-81ac-405036cf9ff6
+  ws-opts:
+    headers:
+      Host: kalami-eew.pages.dev
+    path: /
+- name: 🇺🇸US²_37|1.0MB/s|100%|GPT|GM|YT|TK|NF|X|[广播|机房]
+  password: 19dd9c70-e4a5-11ed-8347-f23c9164ca5d
+  port: 443
+  server: 81578c1d-tegxs0-tug19l-1go3q.se.oshuawei.com
+  sni: 81578c1d-tegxs0-tug19l-1go3q.se.oshuawei.com
+  tls: true
+  type: http
+  username: 19dd9c70-e4a5-11ed-8347-f23c9164ca5d
+- client-fingerprint: chrome
+  name: 🇺🇸US¹-LV⁰_1|0.5MB/s|X
+  network: ws
+  port: 2096
+  server: 162.251.82.238
+  servername: sni.jpmj.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: sni.jpmj.dev
+    max-early-data: 2560
+    path: /?Telegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹⁺_2|1.2MB/s|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 89.110.127.51
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Moto G (5) Build/NPPS25.137-93-14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- name: 🇺🇸US²_38|0.6MB/s|0%|GPT⁺|GM|YT|TK|NF|X|[原生|机房]
+  password: 6e8482fb-1f9b-11ed-af5f-f23c91cfbbc9
+  port: 15229
+  server: bf2b89fc-tegxs0-tkka1f-1k25p.cu.oshuawei.com
+  sni: bf2b89fc-tegxs0-tkka1f-1k25p.cu.oshuawei.com
+  tls: true
+  type: http
+  username: 6e8482fb-1f9b-11ed-af5f-f23c91cfbbc9
+- name: 🇺🇸US²_39|1.2MB/s|6%|GPT⁺|GM|TK|NF|X|History|[原生|机房]
+  password: ""
+  port: 443
+  server: 132.145.156.67
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ""
+- name: 🇭🇰HK²_35|0.7MB/s|1%|YT|NF|D+|X|[原生|住宅]
+  password: a18ef18e-293a-11ef-b76e-f23c91cfbbc9
+  port: 5228
+  server: e9179328-t9zts0-tifnix-1ro8s.cm4.oshuawei.com
+  sni: e9179328-t9zts0-tifnix-1ro8s.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: a18ef18e-293a-11ef-b76e-f23c91cfbbc9
+- client-fingerprint: chrome
+  name: 🇰🇷KR¹-SG⁰_8|2.0MB/s|NF|D+|X
+  network: ws
+  port: 10912
+  server: 183.103.4.162
+  tls: true
+  type: vless
+  udp: true
+  uuid: 26524cce-d514-4014-a426-365fb266a14d
+  ws-opts:
+    headers:
+      Host: xfxl35a.node-edge.gfw.hidns.co
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/52.0.2743.116 Safari/537.36
+    path: /danfengfp
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹⁺_15|0.7MB/s|TK|NF|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 109.120.186.137
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/44.0.2403.157 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- name: 🇭🇰HK²_36|0.9MB/s|1%|YT|NF|D+|X|[原生|住宅]
+  password: 759bf004-6137-11ec-bd7c-f23c913c8d2b
+  port: 5228
+  server: 7d4f7060-ta1og0-thiwul-1gcq2.cm4.oshuawei.com
+  sni: 7d4f7060-ta1og0-thiwul-1gcq2.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 759bf004-6137-11ec-bd7c-f23c913c8d2b
+- name: 🇺🇸US²_40|1.0MB/s|GPT|GM|TK|NF|X
+  password: c12f73f6-e8c7-11ed-9246-f23c9164ca5d
+  port: 443
+  server: cfee1b41-teisg0-tjsm26-6gn6.se.oshuawei.com
+  sni: cfee1b41-teisg0-tjsm26-6gn6.se.oshuawei.com
+  tls: true
+  type: http
+  username: c12f73f6-e8c7-11ed-9246-f23c9164ca5d
+- name: 🇭🇰HK²_37|1.3MB/s|1%|YT|NF|D+|X|History|[原生|住宅]
+  password: 460749c2-bcef-11ee-89fc-f23c913c8d2b
+  port: 5228
+  server: 446db191-tbbz40-tubliy-1la7v.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 460749c2-bcef-11ee-89fc-f23c913c8d2b
+- cipher: aes-256-cfb
+  name: 🇻🇳VN²_2|0.6MB/s|GPT⁺|NF|X|History|[原生|机房]
+  password: "Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV"
+  port: 38388
+  server: 103.186.154.187
+  type: ss
+- name: 🇭🇰HK²_38|0.6MB/s|1%|YT|NF|D+|X|[原生|住宅]
+  password: 9cc3c03e-21fd-11ee-a642-f23c91369f2d
+  port: 5228
+  server: c92fc331-tegxs0-tqx9ef-1k0yf.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 9cc3c03e-21fd-11ee-a642-f23c91369f2d
+- name: 🇺🇸US²_41|1.8MB/s|0%|GPT⁺|GM|YT|TK|NF|X|[原生|机房]
+  password: 87b31a02-172e-11ee-a11f-f23c913c8d2b
+  port: 15229
+  server: 07326999-tegxs0-thvc3p-1o4kv.cu.oshuawei.com
+  sni: 07326999-tegxs0-thvc3p-1o4kv.cu.oshuawei.com
+  tls: true
+  type: http
+  username: 87b31a02-172e-11ee-a11f-f23c913c8d2b
+- client-fingerprint: chrome
+  encryption: none
+  grpc-opts:
+    grpc-service-name: vless-grpc-reality
+  name: 🇩🇪DE²_8|3.4MB/s|30%|GPT⁺|YT|TK|NF|X|[原生|机房]
+  network: grpc
+  port: 8082
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ""
+  server: o11111o.club
+  servername: id.vk.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f6808c62-cfe0-438c-aae6-44fe6ef51e47
+  xudp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: "1000"
+  name: 🇩🇪DE²_7|0.8MB/s|0%|GPT⁺|YT-CN|TK|NF|D+|X|Succeed|[广播|商宽]
+  port: 20088
+  protocol: udp
+  server: 5.83.129.153
+  skip-cert-verify: true
+  sni: apple.com
+  type: hysteria
+  up: "500"
+- alterId: "0"
+  cipher: auto
+  name: 🇩🇪DE²_9|3.9MB/s|0%|GPT⁺|TK-FR|NF|D+|X|[广播|机房]
+  network: ws
+  port: 80
+  server: www.shopify.com
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 3171ac5c-d746-4298-82e0-d46f2f5aa51f
+  ws-opts:
+    headers:
+      Host: de.gfw.hidns.co
+    path: /danfeng
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹⁺_16|0.6MB/s|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 147.45.197.233
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇰🇷KR¹-LV⁰_4|4.2MB/s|GPT|NF|X
+  network: ws
+  port: 10003
+  server: 220.127.122.167
+  servername: sni.111000.dns.army
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: sni.111000.dns.army
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.106 Safari/537.36
+    path: /?ed=2560&https://t.me/WangCai2🇨🇳
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US¹-DE⁰_4|1.1MB/s|GM|YT|TK|NF|D+|X|[原生|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 31.58.50.143
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/50.0.2661.102 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  http-opts:
+    headers: {}
+    path:
+    - /
+  name: 🇩🇪DE²_10|0.6MB/s|GPT|YT-RU|NF|D+|X
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: V6FabatADtcX7aO9KMjGCadJC4LuQ_5nRViab-z-nFQ
+    short-id: "23"
+  server: polsha.pineappled.org
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 629d2ccc-3a2a-4dd3-83d2-86b25fc8783e
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  grpc-opts:
+    grpc-service-name: vless-grpc-reality
+  name: 🇩🇪DE²_11|2.9MB/s|19%|GPT⁺|YT|TK|NF|X|[原生|机房]
+  network: grpc
+  port: 8082
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ""
+  server: 46.228.205.210
+  servername: id.vk.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f6808c62-cfe0-438c-aae6-44fe6ef51e47
+  xudp: true
+- multiplexing: MULTIPLEXING_LOW
+  name: 🇿🇦ZA²_1|5.1MB/s|0%|GPT⁺|YT-CN|NF|D+|X|History|[广播|机房]
+  password: dongtaiwang.com
+  port: 28866
+  server: 45.221.98.11
+  transport: TCP
+  type: mieru
+  username: dongtaiwang.com
+- name: 🇭🇰HK²_39|0.6MB/s|1%|YT|NF|D+|X|History|[原生|住宅]
+  password: 398e0d38-8649-11ef-959c-f23c9164ca5d
+  port: 5228
+  server: cba98ce0-t9zts0-thzbn1-1gxvd.cm4.oshuawei.com
+  sni: cba98ce0-t9zts0-thzbn1-1gxvd.cm4.oshuawei.com
+  tls: true
+  type: http
+  username: 398e0d38-8649-11ef-959c-f23c9164ca5d
+- name: 🇺🇸US²_42|1.3MB/s|50%|GPT⁺|GM|NF|X|History|[广播|机房]
+  password: ""
+  port: 9002
+  server: 156.146.59.47
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ""
+- name: 🇺🇸US²_43|1.7MB/s|65%|GPT⁺|GM|NF|X|History|[广播|机房]
+  password: ""
+  port: 9002
+  server: 156.146.59.3
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ""
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹⁺_17|0.6MB/s|GPT|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 178.128.198.120
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J730GM Build/NRD90M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹-LV⁰_2|3.7MB/s|0%|GPT|TK|NF|D+|X|[广播|机房]
+  network: ws
+  port: 443
+  server: 151.242.69.201
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: sni.111000.v6.army
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /%3Fhttps%3A//t.me/WangCai2%F0%9F%87%A8%F0%9F%87%B3
+  xudp: true
+- cipher: aes-256-cfb
+  name: 🇻🇳VN²_3|0.6MB/s|GPT⁺|GM|YT-US|NF|X|History|[原生|机房]
+  password: "Xn8jKdmDM00IeO%#$#fJAMtsEAEUOpH/YWYtYqDFnT0SV"
+  port: 38388
+  server: 103.186.154.223
+  type: ss
+- client-fingerprint: chrome
+  name: 🇸🇪SE¹-DE⁰_5|0.6MB/s|GPT|TK|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 94.183.235.241
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J710F Build/NRD90M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- name: 🇺🇸US²_44|1.3MB/s|2%|GPT⁺|GM|YT|TK|NF|X|[原生|机房]
+  password: 1b9c460e-f026-11ef-b737-f23c91cfbbc9
+  port: 8443
+  server: 4efebae0-teisg0-tet9be-1s0a7.sj.oshuawei.com
+  skip-cert-verify: true
+  sni: 4efebae0-teisg0-tet9be-1s0a7.sj.oshuawei.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹⁺_3|0.7MB/s|GPT|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 2053
+  server: 45.136.124.122
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  name: 🇩🇪DE¹⁺_18|1.4MB/s|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 95.216.199.105
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36
+    path: /trTelegram🇨🇳 @WangCai2
+- name: 🇯🇵JP²_5|0.8MB/s|0%|GPT⁺|YT-CN|D+|X|History|[原生|机房]
+  password: f8eca8df-a1a5-4918-a194-d34112a3673f
+  port: 443
+  server: jc8U654714155239871.j8cdn.cdnxiaohongshu.com
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: f8eca8df-a1a5-4918-a194-d34112a3673f
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹⁺_4|0.9MB/s|TK|NF|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 107.189.20.166
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.110 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- name: 🇰🇷KR¹-SG⁰_9|2.4MB/s|X|[广播|机房]
+  network: ws
+  port: 35342
+  server: 14.45.98.52
+  servername: xfxl35a.node-edge.gfw.hidns.co
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 26524cce-d514-4014-a426-365fb266a14d
+  ws-opts:
+    headers:
+      Host: xfxl35a.node-edge.gfw.hidns.co
+    path: /danfeng
+  xudp: true
+- name: 🇸🇬SG¹-DE⁰_3|1.1MB/s|GPT|YT|X
+  network: ws
+  port: 2053
+  server: www.ecommercetimes.com
+  servername: qyi.fqjd663.ggff.net
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8c4604ef-749c-4b56-adf1-7da405002a21
+  ws-opts:
+    headers:
+      Host: qyi.fqjd663.ggff.net
+    path: /
+  xudp: true
+- name: 🇺🇸US²_45|1.1MB/s|0%|GPT⁺|GM|YT|NF|X|[原生|机房]
+  password: 5dc6fa05-a601-aba6-7761-ecde22d2b0fc
+  port: 15229
+  server: f84bb9f2-tegxs0-tonrmx-8n27.cu.oshuawei.com
+  sni: f84bb9f2-tegxs0-tonrmx-8n27.cu.oshuawei.com
+  tls: true
+  type: http
+  username: 5dc6fa05-a601-aba6-7761-ecde22d2b0fc
+- client-fingerprint: chrome
+  name: 🇳🇱NL¹-DE⁰_12|0.5MB/s|D+|X|[广播|机房]
+  network: ws
+  password: "8r<[9'l6hAO#8ZQi"
+  port: 8443
+  server: 109.234.34.26
+  skip-cert-verify: false
+  sni: Koma-YT.PAGeS.Dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /trTelegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  ech-opts:
+    enable: true
+    query-server-name: encryptedsni.com
+  name: 🇰🇷KR¹-SG⁰_10|1.4MB/s|10%|GPT⁺|GM|YT|NF|D+|X|Succeed|[原生|机房]
+  network: ws
+  port: 11434
+  server: 49.142.200.31
+  servername: ynwta9.api-edge.fgfw.qzz.io
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 26524cce-d514-4014-a426-365fb266a14d
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: ynwta9.api-edge.fgfw.qzz.io
+    max-early-data: 2560
+    path: /danfeng
+- client-fingerprint: chrome
+  name: 🇺🇸US¹-LV⁰_2|0.7MB/s|GPT⁺|YT|NF|X
+  network: ws
+  port: 2096
+  server: 25.129.198.238
+  servername: sni.jpmj.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  ws-opts:
+    headers:
+      Host: sni.jpmj.dev
+    path: /?ed=2560&Telegram🇨🇳@WangCai2
